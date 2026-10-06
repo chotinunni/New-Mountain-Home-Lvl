@@ -149,7 +149,9 @@ PlayerSettings:
   visionOSBundleVersion: 1.0
   tvOSBundleVersion: 1.0
   bundleVersion: 0.1.0
-  preloadedAssets: []
+  preloadedAssets:
+  - {fileID: 11400000, guid: 2f3a07b182aa0c540b0503dda207f8bb, type: 2}
+  - {fileID: 11400000, guid: 77219d79bbb0b414bbc165652e6df3df, type: 2}
   metroInputSource: 0
   wsaTransparentSwapchain: 0
   xboxOneDisableKinectGpuReservation: 1
@@ -830,7 +832,24 @@ PlayerSettings:
   webWasm2023: 1
   webEnableSubmoduleStrippingCompatibility: 0
   scriptingDefineSymbols:
-    Standalone: SENTIS_ANALYTICS_ENABLED
+    Android: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    EmbeddedLinux: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    GameCoreScarlett: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    GameCoreXboxOne: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    Kepler: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    LinuxHeadlessSimulation: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    Nintendo Switch: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    Nintendo Switch 2: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    PS4: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    PS5: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    QNX: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    Standalone: SENTIS_ANALYTICS_ENABLED;APP_UI_EDITOR_ONLY;UNITY_POST_PROCESSING_STACK_V2;MVC_COMMUNITY;__MICROSPLAT__;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    VisionOS: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    WebGL: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    Windows Store Apps: BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    XboxOne: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    iPhone: BCG_RCCP;BCG_RCCP_LITE;BCG_URP
+    tvOS: UNITY_POST_PROCESSING_STACK_V2;BCG_RCCP;BCG_RCCP_LITE;BCG_URP
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:
@@ -927,14 +946,14 @@ PlayerSettings:
   qnxGraphicConfPath: 
   apiCompatibilityLevel: 6
   captureStartupLogs: {}
-  activeInputHandler: 1
+  activeInputHandler: 2
   windowsGamepadBackendHint: 0
   enableDirectStorage: 0
-  cloudProjectId: 
+  cloudProjectId: 0ae4bff6-572f-4d3a-90dc-3a25ecb03767
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: 
-  organizationId: 
+  projectName: New Mountain Home Lvl
+  organizationId: lawohms2525
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
